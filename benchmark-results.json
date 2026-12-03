@@ -1,0 +1,116 @@
+[
+  {
+    "calls": 100000,
+    "input_events": 492157,
+    "seed": 20261203,
+    "batch_size": 512,
+    "seconds": 26.526,
+    "calls_per_second": 3769.9,
+    "events_per_second": 18553.8,
+    "commit_p95_ms": 25.03,
+    "database_bytes": 75304960,
+    "violation_precision": 1.0,
+    "violation_recall": 1.0,
+    "confusion_matrix": {
+      "tp": 13517,
+      "fp": 0,
+      "fn": 0,
+      "tn": 86483
+    },
+    "snapshot_mismatches": 0,
+    "summary": {
+      "policy_version": "voice-audit-v1",
+      "pass": 82506,
+      "open": 0,
+      "review": 3977,
+      "violation": 13517,
+      "stale_open": 0,
+      "rejected_lines": 0
+    },
+    "environment": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+      "logical_cpus": 16,
+      "python": "3.12.10",
+      "sqlite": "3.49.1",
+      "writers": 1,
+      "journal": "WAL/FULL"
+    }
+  },
+  {
+    "calls": 100000,
+    "input_events": 492572,
+    "seed": 20261204,
+    "batch_size": 512,
+    "seconds": 26.782,
+    "calls_per_second": 3733.9,
+    "events_per_second": 18392.1,
+    "commit_p95_ms": 27.4,
+    "database_bytes": 75304960,
+    "violation_precision": 1.0,
+    "violation_recall": 1.0,
+    "confusion_matrix": {
+      "tp": 13530,
+      "fp": 0,
+      "fn": 0,
+      "tn": 86470
+    },
+    "snapshot_mismatches": 0,
+    "summary": {
+      "policy_version": "voice-audit-v1",
+      "pass": 82535,
+      "open": 0,
+      "review": 3935,
+      "violation": 13530,
+      "stale_open": 0,
+      "rejected_lines": 0
+    },
+    "environment": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+      "logical_cpus": 16,
+      "python": "3.12.10",
+      "sqlite": "3.49.1",
+      "writers": 1,
+      "journal": "WAL/FULL"
+    }
+  },
+  {
+    "calls": 100000,
+    "input_events": 492832,
+    "seed": 20261205,
+    "batch_size": 512,
+    "seconds": 25.426,
+    "calls_per_second": 3932.9,
+    "events_per_second": 19382.6,
+    "commit_p95_ms": 26.58,
+    "database_bytes": 75288576,
+    "violation_precision": 1.0,
+    "violation_recall": 1.0,
+    "confusion_matrix": {
+      "tp": 13700,
+      "fp": 0,
+      "fn": 0,
+      "tn": 86300
+    },
+    "snapshot_mismatches": 0,
+    "summary": {
+      "policy_version": "voice-audit-v1",
+      "pass": 82304,
+      "open": 0,
+      "review": 3996,
+      "violation": 13700,
+      "stale_open": 0,
+      "rejected_lines": 0
+    },
+    "environment": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+      "logical_cpus": 16,
+      "python": "3.12.10",
+      "sqlite": "3.49.1",
+      "writers": 1,
+      "journal": "WAL/FULL"
+    }
+  }
+]
