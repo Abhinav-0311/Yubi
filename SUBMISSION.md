@@ -1,8 +1,8 @@
 # Problem 4 · AI Voice Agent Safety & Invariant Verification
 
 - **Candidate Name**  Abhinav Jain
-- **Institution & Roll Identifier**  Vellore Institute of Technology, Bhopal | [College roll number]
-- **GitHub Repository Link**  [Reviewer-accessible repository URL]
+- **Institution & Roll Identifier**  Vellore Institute of Technology, Bhopal | 23BCG10130
+- **GitHub Repository Link**  [Abhinav-0311/Yubi](https://github.com/Abhinav-0311/Yubi)
 - **Target Commit Hash**  Supply the exact frozen SHA with the submission form. A Git commit cannot reliably embed its own hash.
 
 ## 1. Problem Definition
